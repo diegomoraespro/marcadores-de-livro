@@ -1,0 +1,136 @@
+{
+  "titulo_livro": "Farmacologia Veterinária",
+  "marcadores": [
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 1 Princípios de Farmacologia",
+      "pagina": 1,
+      "capitulos": [
+        {"titulo": "Farmacologia Veterinária: Uma Introdução à Disciplina", "pagina": 3},
+        {"titulo": "Absorção, Distribuição, Metabolismo e Eliminação", "pagina": 8},
+        {"titulo": "Farmacocinética", "pagina": 41},
+        {"titulo": "Mecanismo de ação do fármaco e integração da farmacocinética/farmacodinâmica no regime posológico Otimização para Medicina Veterinária", "pagina": 65},
+        {"titulo": "Princípios de Farmacêutica e Formas Farmacêuticas Veterinárias", "pagina": 87}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 2 Medicamentos que atuam no sistema nervoso autônomo",
+      "pagina": 111,
+      "capitulos": [
+        {"titulo": "Introdução ao Sistema Nervoso Autônomo e Farmacologia Autonômica", "pagina": 113},
+        {"titulo": "Agonistas e Antagonistas dos Receptores Adrenérgicos", "pagina": 131},
+        {"titulo": "Farmacologia Colinérgica: Fármacos Autonômicos", "pagina": 151}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 3 Anestésicos e Analgésicos, e Fármacos que Atuam no Sistema Nervoso Central",
+      "pagina": 165,
+      "capitulos": [
+        {"titulo": "Introdução aos fármacos que atuam no sistema nervoso central e princípios da anestesiologia", "pagina": 167},
+        {"titulo": "Agentes Bloqueadores Neuromusculares", "pagina": 194},
+        {"titulo": "Anestésicos Inalatórios", "pagina": 216},
+        {"titulo": "Agentes Anestésicos Injetáveis", "pagina": 247},
+        {"titulo": "Analgésicos opioides", "pagina": 281},
+        {"titulo": "Sedativos e Tranquilizantes", "pagina": 324},
+        {"titulo": "Anestésicos Locais", "pagina": 369},
+        {"titulo": "Agentes de Eutanásia", "pagina": 387},
+        {"titulo": "Medicamentos Anticonvulsivantes", "pagina": 395}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 4 Autacoides e Anti-inflamatórios",
+      "pagina": 449,
+      "capitulos": [
+        {"titulo": "Drogas que Afetam o Comportamento Animal", "pagina": 416},
+        {"titulo": "Histamina, Serotonina e seus Antagonistas", "pagina": 451},
+        {"titulo": "Analgésicos, Antiinflamatórios, Antipiréticos", "pagina": 467}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 5 Medicamentos que atuam no sistema cardiovascular",
+      "pagina": 501,
+      "capitulos": [
+        {"titulo": "Digitalis, Inotrópicos Positivos e Vasodilatadores", "pagina": 503},
+        {"titulo": "Agentes Antiarrítmicos", "pagina": 537}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 6 Medicamentos que afetam a função renal e o equilíbrio hidroeletrolítico",
+      "pagina": 553,
+      "capitulos": [
+        {"titulo": "Princípios do Equilíbrio Ácido-Base: Terapia de Fluidos e Eletrólitos, Substitutos do Sangue", "pagina": 555},
+        {"titulo": "Diuréticos e Farmacologia Renal", "pagina": 593}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 7 Medicamentos que atuam no sangue e nos elementos sanguíneos",
+      "pagina": 623,
+      "capitulos": [
+        {"titulo": "Anticoagulantes, Antiplaquetários e Hemostáticos", "pagina": 625}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 8 Farmacologia Endócrina",
+      "pagina": 647,
+      "capitulos": [
+        {"titulo": "Hormônios hipotalâmicos e hipofisários", "pagina": 649},
+        {"titulo": "Hormônios que Afetam a Reprodução", "pagina": 674},
+        {"titulo": "Hormônio da Tireoide e Medicamentos Antitireoidianos", "pagina": 691},
+        {"titulo": "Glicocorticoides, Mineralocorticoides e Fármacos Adrenolíticos", "pagina": 729},
+        {"titulo": "Medicamentos que influenciam o metabolismo da glicose", "pagina": 763}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 9 Quimioterapia de Doenças Microbianas",
+      "pagina": 779,
+      "capitulos": [
+        {"titulo": "Antissépticos e Desinfetantes", "pagina": 781},
+        {"titulo": "Sulfonamidas e Sulfonamidas Potencializadas", "pagina": 796},
+        {"titulo": "Antibióticos Lactamos: Penicilinas, Cefalosporinas e Medicamentos Relacionados", "pagina": 826},
+        {"titulo": "Antibióticos Tetraciclinas", "pagina": 858},
+        {"titulo": "Antibióticos Aminoglicosídeos", "pagina": 877},
+        {"titulo": "Cloranfenicol e derivados, macrolídeos, lincosamidas e antimicrobianos diversos", "pagina": 903},
+        {"titulo": "Medicamentos antimicrobianos fluoroquinolonas", "pagina": 953},
+        {"titulo": "Medicamentos Antifúngicos e Antivirais", "pagina": 988}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 10 Quimioterapia de Doenças Parasitárias",
+      "pagina": 1033,
+      "capitulos": [
+        {"titulo": "Medicamentos Antinematodiais", "pagina": 1035},
+        {"titulo": "Medicamentos anticestodais e antitrematódeos", "pagina": 1081},
+        {"titulo": "Lactonas Macrocíclicas: Compostos Endectocidas", "pagina": 1102},
+        {"titulo": "Medicamentos Antiprotozoários", "pagina": 1128},
+        {"titulo": "Ectoparasiticidas", "pagina": 1166}
+      ]
+    },
+    {
+      "tipo": "Secao",
+      "titulo": "Seção 11 Áreas de Especialização em Farmacologia",
+      "pagina": 1189,
+      "capitulos": [
+        {"titulo": "Quimioterapia de Doenças Neoplásicas", "pagina": 1191},
+        {"titulo": "Medicamentos Imunossupressores", "pagina": 1226},
+        {"titulo": "Medicamentos para o Tratamento de Doenças Gastrointestinais", "pagina": 1245},
+        {"titulo": "Dermatofarmacologia: Medicamentos que atuam localmente na pele", "pagina": 1278},
+        {"titulo": "Medicamentos que afetam o sistema respiratório", "pagina": 1302},
+        {"titulo": "Farmacologia Oftálmica", "pagina": 1321},
+        {"titulo": "Farmacogenômica", "pagina": 1332},
+        {"titulo": "Considerações para o tratamento de pequenos animais produtores de alimentos com produtos farmacêuticos veterinários", "pagina": 1345},
+        {"titulo": "Considerações únicas relativas ao uso de medicamentos em animais destinados ao consumo humano", "pagina": 1358},
+        {"titulo": "Farmacologia em Animais Aquáticos", "pagina": 1373},
+        {"titulo": "Farmacologia Zoológica", "pagina": 1395}
+      ]
+    }
+  ]
+}
